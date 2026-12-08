@@ -245,7 +245,7 @@
     "slug": "apogeu",
     "title": "Apogeu",
     "short": "Apogeu",
-    "tagline": "Planilha de trail run grátis, com treinos que se ajustam e subidas reais perto de você",
+    "tagline": "Planilha de trail run grátis que monta o treino e gera percursos prontos perto de você, na distância e no desnível certos",
     "year": "2026",
     "category": [
       "web",
@@ -253,15 +253,15 @@
     ],
     "status": "Em testes com usuários",
     "featured": false,
-    "summary": "PWA em português para quem corre em montanha. Monta um plano de treino até a prova alvo a partir dos tempos de asfalto, da rotina e do desnível da prova, explica cada treino, sugere subidas reais perto de onde a pessoa está para os treinos com desnível e ajusta o plano conforme os treinos registrados.",
+    "summary": "PWA em português para quem corre em montanha. Monta um plano de treino até a prova alvo a partir dos tempos de asfalto, da rotina e do desnível da prova, explica cada treino e ajusta o plano conforme os treinos registrados. O diferencial: para cada treino, gera vários percursos prontos perto de onde a pessoa está, já com a distância e o ganho de elevação que o treino pede, em GPX para o relógio.",
     "details": [
       "O plano parte de métricas de corrida (VDOT, zonas, km-esforço) e de um fator de montanha calibrado com as provas de trail da própria atleta, que melhora quando ela faz treinos fortes. Ao registrar um treino, com cansaço, mal-estar ou lesão, ou ao enviar o arquivo do relógio (GPX/FIT) ou importar do Strava, o app compara com o planejado e corta carga na semana quando há sobrecarga. O plano também considera o ciclo menstrual, evitando treinos intensos nos dias de menos energia.",
-      "Para os treinos com subida, um indexador cruza o OpenStreetMap com o modelo de elevação Copernicus e monta uma tabela de subidas reais; um roteador a pé (GraphHopper) compõe percursos com GPX para o relógio. O domínio fica em pacotes sem dependência de framework, e o app funciona offline no celular, mostrando o treino do dia sem sinal.",
+      "O que nenhum outro app do tipo faz: em vez de dizer só \"corra 12 km com 600 m de D+\" e deixar a atleta descobrir onde, o Apogeu gera mais de uma opção de percurso perto dela, cada uma já na distância e no ganho de elevação do treino, e entrega o GPX pronto para o relógio. Para isso, um indexador cruza o OpenStreetMap com o modelo de elevação Copernicus e monta uma tabela de subidas reais, e um compositor de rotas combina repetições de subida com um complemento plano usando um roteador a pé (GraphHopper). O domínio fica em pacotes sem dependência de framework, e o app funciona offline no celular, mostrando o treino do dia sem sinal.",
       "Privacidade desde o desenho: todas as tabelas com Row Level Security testada (pgTAP), localização usada só na requisição e nunca gravada, arquivos num bucket privado e opção de baixar todos os dados ou excluir a conta."
     ],
     "highlights": [
       "Motor de treino próprio: VDOT, zonas, fator de montanha, periodização e replanejamento",
-      "Subidas reais perto da atleta: OpenStreetMap + Copernicus DEM + GraphHopper, com GPX",
+      "Vários percursos GPX perto da atleta, já na distância e no D+ do treino: ela não precisa planejar o caminho",
       "Ajuste do plano por registro, arquivo do relógio (GPX/FIT) ou Strava",
       "PWA offline, acessível (WCAG 2.1 AA verificado por axe) e sem rolagem horizontal a 360 px",
       "RLS em todas as tabelas, testes de banco com pgTAP e testes por propriedade (fast-check)",
