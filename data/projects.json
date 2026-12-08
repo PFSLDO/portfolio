@@ -242,6 +242,98 @@
     }
   },
   {
+    "slug": "apogeu",
+    "title": "Apogeu",
+    "short": "Apogeu",
+    "tagline": "Planilha de trail run grátis, com treinos que se ajustam e subidas reais perto de você",
+    "year": "2026",
+    "category": [
+      "web",
+      "mobile"
+    ],
+    "status": "Em testes com usuários",
+    "featured": false,
+    "summary": "PWA em português para quem corre em montanha. Monta um plano de treino até a prova alvo a partir dos tempos de asfalto, da rotina e do desnível da prova, explica cada treino, sugere subidas reais perto de onde a pessoa está para os treinos com desnível e ajusta o plano conforme os treinos registrados.",
+    "details": [
+      "O plano parte de métricas de corrida (VDOT, zonas, km-esforço) e de um fator de montanha calibrado com as provas de trail da própria atleta, que melhora quando ela faz treinos fortes. Ao registrar um treino, com cansaço, mal-estar ou lesão, ou ao enviar o arquivo do relógio (GPX/FIT) ou importar do Strava, o app compara com o planejado e corta carga na semana quando há sobrecarga. O plano também considera o ciclo menstrual, evitando treinos intensos nos dias de menos energia.",
+      "Para os treinos com subida, um indexador cruza o OpenStreetMap com o modelo de elevação Copernicus e monta uma tabela de subidas reais; um roteador a pé (GraphHopper) compõe percursos com GPX para o relógio. O domínio fica em pacotes sem dependência de framework, e o app funciona offline no celular, mostrando o treino do dia sem sinal.",
+      "Privacidade desde o desenho: todas as tabelas com Row Level Security testada (pgTAP), localização usada só na requisição e nunca gravada, arquivos num bucket privado e opção de baixar todos os dados ou excluir a conta."
+    ],
+    "highlights": [
+      "Motor de treino próprio: VDOT, zonas, fator de montanha, periodização e replanejamento",
+      "Subidas reais perto da atleta: OpenStreetMap + Copernicus DEM + GraphHopper, com GPX",
+      "Ajuste do plano por registro, arquivo do relógio (GPX/FIT) ou Strava",
+      "PWA offline, acessível (WCAG 2.1 AA verificado por axe) e sem rolagem horizontal a 360 px",
+      "RLS em todas as tabelas, testes de banco com pgTAP e testes por propriedade (fast-check)",
+      "Feito com especificação (Spec Kit) antes do código"
+    ],
+    "stack": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "PWA (Serwist)",
+      "MapLibre",
+      "GraphHopper",
+      "OpenStreetMap",
+      "Copernicus DEM",
+      "Strava API",
+      "Chart.js",
+      "Sentry",
+      "Vitest",
+      "fast-check",
+      "Playwright",
+      "pgTAP",
+      "Docker",
+      "Spec Kit"
+    ],
+    "languages": [
+      "TypeScript",
+      "SQL"
+    ],
+    "links": {},
+    "private": true,
+    "images": [
+      {
+        "src": "assets/img/projects/apogeu-logo.png",
+        "caption": "Logo do Apogeu: curvas de nível de uma montanha",
+        "contain": true
+      }
+    ],
+    "diagram": {
+      "title": "Como o treino é montado",
+      "steps": [
+        {
+          "t": "Perfil",
+          "s": "tempos · rotina · prova"
+        },
+        {
+          "t": "Motor",
+          "s": "VDOT · zonas · fator montanha"
+        },
+        {
+          "t": "Plano",
+          "s": "semanas até a prova"
+        },
+        {
+          "t": "Onde treinar",
+          "s": "subidas reais + GPX"
+        },
+        {
+          "t": "Registro",
+          "s": "relógio · Strava · sensações"
+        }
+      ],
+      "edges": [
+        "métricas",
+        "periodização",
+        "treino com D+",
+        "replaneja"
+      ]
+    }
+  },
+  {
     "slug": "apex-rocketry",
     "title": "Apex Rocketry · Aviônica de foguetes",
     "tagline": "Presidente da equipe e diretora de eletrônica na equipe de foguetemodelismo da UFSC",
