@@ -252,7 +252,7 @@
       "mobile"
     ],
     "status": "Em testes com usuários",
-    "featured": false,
+    "featured": true,
     "summary": "PWA em português para quem corre em montanha. Monta um plano de treino até a prova alvo a partir dos tempos de asfalto, da rotina e do desnível da prova, explica cada treino e ajusta o plano conforme os treinos registrados. O diferencial: para cada treino, gera vários percursos prontos perto de onde a pessoa está, já com a distância e o ganho de elevação que o treino pede, em GPX para o relógio.",
     "details": [
       "O plano parte de métricas de corrida (VDOT, zonas, km-esforço) e de um fator de montanha calibrado com as provas de trail da própria atleta, que melhora quando ela faz treinos fortes. Ao registrar um treino, com cansaço, mal-estar ou lesão, ou ao enviar o arquivo do relógio (GPX/FIT) ou importar do Strava, o app compara com o planejado e corta carga na semana quando há sobrecarga. O plano também considera o ciclo menstrual, evitando treinos intensos nos dias de menos energia.",
@@ -295,6 +295,21 @@
     "links": {},
     "private": true,
     "images": [
+      {
+        "src": "assets/img/projects/apogeu-percurso.jpg",
+        "caption": "Percurso gerado para o treino do dia: subida real perto da atleta, mapa, perfil de altimetria e instruções passo a passo",
+        "pos": "top"
+      },
+      {
+        "src": "assets/img/projects/apogeu-trilha.jpg",
+        "caption": "Outra opção para o mesmo treino, numa trilha: escolher, baixar o GPX ou reportar problema, com cuidados antes de ir para a montanha",
+        "pos": "top"
+      },
+      {
+        "src": "assets/img/projects/apogeu-consentimentos.jpg",
+        "caption": "Integração com o Strava e consentimentos por finalidade, incluindo o ciclo menstrual como dado de saúde sensível",
+        "pos": "top"
+      },
       {
         "src": "assets/img/projects/apogeu-logo.png",
         "caption": "Logo do Apogeu: curvas de nível de uma montanha",
