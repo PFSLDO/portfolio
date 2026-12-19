@@ -527,6 +527,74 @@
     "short": "Travamento óptico"
   },
   {
+    "slug": "explorando-com-pamela",
+    "title": "Explorando com Pamela",
+    "tagline": "O site do meu canal no YouTube de trilhas, acampamentos e trail run: link da bio, equipamentos, cupons e parcerias",
+    "year": "2026",
+    "category": [
+      "web"
+    ],
+    "status": "No ar",
+    "featured": false,
+    "summary": "Site do canal Explorando com Pamela, que funciona como página de \"link da bio\" e reúne os equipamentos que eu uso nas trilhas (com comentário sincero sobre cada um), meus cupons, um canal de sugestões e a página de parcerias com mídia kit em PDF.",
+    "details": [
+      "O conteúdo fica em arquivos YAML validados por schema no build, com checagem de que toda categoria e loja citada existe, para nenhum item sumir do site sem aviso. Os cupons saem do ar sozinhos no fim do dia da validade, no fuso de São Paulo, e os vídeos do canal são lidos do feed público do YouTube no build, sem chave de API: se o YouTube falhar, o site continua sendo gerado.",
+      "Para eu atualizar sem mexer em código, há um guia passo a passo para editar cupons, equipamentos e fotos pelo navegador do GitHub. Cada pull request passa por testes unitários, de navegador e de acessibilidade, checagem de links, de privacidade (nenhum e-mail, telefone ou GPS nas páginas geradas) e Lighthouse mobile com nota mínima 90. O site é estático, publicado na Cloudflare, e é refeito todo dia para atualizar vídeos e cupons."
+    ],
+    "highlights": [
+      "Página de link da bio, equipamentos com filtro por categoria, cupons com botão de copiar e mídia kit em PDF",
+      "Conteúdo em YAML validado no build, com checagem de referências entre itens",
+      "Vídeos do canal lidos do feed do YouTube no build, sem chave de API",
+      "Testes com Vitest, Playwright e axe; Lighthouse mobile mínimo 90 em CI",
+      "Checagem automática de privacidade e de links quebrados",
+      "Feito com especificação (Spec Kit) antes do código"
+    ],
+    "stack": [
+      "Astro",
+      "TypeScript",
+      "Cloudflare Workers",
+      "GitHub Actions",
+      "YouTube RSS",
+      "GoatCounter",
+      "Vitest",
+      "Playwright",
+      "axe-core",
+      "Lighthouse CI",
+      "lychee",
+      "Spec Kit"
+    ],
+    "languages": [
+      "TypeScript"
+    ],
+    "links": {
+      "live": "https://explorandocompamela.pfsldo.workers.dev/",
+      "extra": [
+        {
+          "label": "Canal no YouTube",
+          "url": "https://www.youtube.com/@ExplorandoComPamela"
+        }
+      ]
+    },
+    "private": true,
+    "images": [
+      {
+        "src": "assets/img/projects/explorando-inicio.jpg",
+        "caption": "Página inicial: link da bio do canal, com o adesivo da temporada e a frase \"Depois do medo, vem o mundo\"",
+        "pos": "top"
+      },
+      {
+        "src": "assets/img/projects/explorando-cupons.jpg",
+        "caption": "Cupons com botão de copiar, aviso de links de afiliado e o que é cada marca",
+        "pos": "top"
+      },
+      {
+        "src": "assets/img/projects/explorando-midia.jpg",
+        "caption": "Mídia kit para marcas, com números do canal, público e formatos de parceria, e download em PDF",
+        "pos": "top"
+      }
+    ]
+  },
+  {
     "slug": "prato-amigo",
     "title": "Prato Amigo",
     "tagline": "Comer sem surpresas, no seu ritmo: sugestões a partir das suas comidas seguras e restrições",
